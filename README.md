@@ -35,6 +35,8 @@ Results:
 All tests passed
 ~~~
 
+Its designed to run on Windows, and a devc++ .dev file is provided to make it simple to build.
+
 # Explanation of differences identified
 Differences identified:
 ~~~
